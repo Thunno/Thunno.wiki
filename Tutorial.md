@@ -66,5 +66,14 @@ In Thunno, many commands automatically vectorise. This means that you can apply 
 (Vectorisation only happens to a depth of 1)
 
 
-[commands]: https://github.com/Thunno/Thunno/wiki/Commands
+# The stack
 
+Thunno, like many other golfing languages uses a [stack].
+
+Any inputs the program receives are placed on the stack at the start. Then, items can be popped (removed) from the stack, or pushed (added) to the stack.
+
+On the [commands page][commands], the second column in the table is "Elements popped". This shows how many items are removed from the top of the stack. Many commands will also push the result to the top of the stack.
+
+
+[commands]: https://github.com/Thunno/Thunno/wiki/Commands
+[stack]: https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
