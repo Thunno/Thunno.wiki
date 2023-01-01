@@ -49,3 +49,21 @@ zC       # Push the ASCII codepage as a string
          # The N flag automatically joins by newlines
          # And then it is output implicitly
 ```
+
+## Asterisk Triangle, \$9\log_{256}(96)\approx\$ 7.41 bytes (`d` flag)
+
+```python
+R{1+'**ZK
+```
+
+Explanation:
+
+```python
+R{1+'**ZK   # Full program. An implicit input is taken.
+R{          # Loop through range(0, input)
+  1+        #  Add one
+      *     #  Multiply this
+    '*      #  With the string "*"
+       ZK   #  Print
+            # The d flag stops the implicit print
+```
