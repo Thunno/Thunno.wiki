@@ -13,7 +13,7 @@ Strings start with `"` in Thunno, so you can use `"Hello, World!"`. However, the
 
 With the `W` and `E` flags, the whole input is taken as the original string and implicitly output.
 
-## Fibonacci Sequence, \$8\log_{256}(96)\approx\$ 6.58 bytes (`Y` `-` flags)
+## Fibonacci Sequence, \$8\log_{256}(96)\approx\$ 6.58 bytes (`Y` flag)
 
 ```python
 R{xyAx+Y
@@ -23,7 +23,6 @@ Explanation:
 
 ```python
 R{xyAx+Y   # Full program. An implicit input is taken.
-           # The - flag reduces this by 1.
 R{         # Loop that many times:
   xy  +    #  Add x and y together
    yAx     #  While storing y in x
