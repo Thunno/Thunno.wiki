@@ -39,22 +39,22 @@ R{         # Loop that many times:
 
 Note that `x` defaults to 0 and `y` defaults to 1.
 
-## ASCII Codepage, \$6\log_{256}(96)\approx\$ 4.94 bytes (`N` flag)
+## ASCII Codepage, \$5\log_{256}(96)\approx\$ 4.12 bytes (`N` flag)
 
 ```python
-zC16Ap
+zC6AP
 ```
 
-[Attempt This Online!](https://ato.pxeger.com/run?1=m72sJKM0Ly9_wYKlpSVpuhbLqpwNzRwLIByo2NJoJT-lWCgHAA)
+[Attempt This Online!](https://ato.pxeger.com/run?1=m72sJKM0Ly9_wYKlpSVpuhZLq5zNHAMgbJhQtJKfUiyUAwA)
 
 Explanation:
 
 ```python
-zC16Ap   # Full program. No inputs.
-zC       # Push the ASCII codepage as a string
-  16Ap   # Split into chunks of length 16
-         # The N flag automatically joins by newlines
-         # And then it is output implicitly
+zC6AP   # Full program. No inputs.
+zC      # Push the ASCII codepage as a string
+  6AP   # Split into 6 chunks
+        # The N flag automatically joins by newlines
+        # And then it is output implicitly
 ```
 
 ## Asterisk Triangle, \$9\log_{256}(96)\approx\$ 7.41 bytes (`d` flag)
