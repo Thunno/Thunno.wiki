@@ -7,7 +7,7 @@
 |Command|Elements Popped|Explanation|
 |-|-|-|
 |`b`|`a`|Binary. Push `bin(a)`|
-|`c`|`a`, `b`|Count. Count the occurrences of `a` in b|
+|`c`|`a`, `b`|Count. Count the occurrences of `a` in `b`|
 |`d`|`a`|Digits/characters of `a`|
 |`e`|`a`|Map. Usage `e CODE E`|
 |`f`|`a`|Factors of `a`, including 1 and `a`|
