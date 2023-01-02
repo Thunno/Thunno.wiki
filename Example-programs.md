@@ -13,7 +13,7 @@ Strings start with `"` in Thunno, so you can use `"Hello, World!"`. However, the
 ```python
 ```
 
-(There's a bug with this which we're just fixing)
+(This did not work before v1.0.3; ATO is currently on v1.0.2)
 
 With the `W` and `E` flags, the whole input is taken as the original string and implicitly output.
 
