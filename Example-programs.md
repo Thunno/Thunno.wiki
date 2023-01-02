@@ -4,12 +4,16 @@
 "Hello, World!
 ```
 
+[Attempt This Online!](https://ato.pxeger.com/run?1=m72sJKM0Ly9_wYKlpSVpuhbrlDxSc3LydRTC84tyUhQhglA5mBoA)
+
 Strings start with `"` in Thunno, so you can use `"Hello, World!"`. However, the final `"` is autocompleted, so you can leave it off.
 
 ## Cat Program, $0\log_{256}(96)\approx\$ 0 bytes (`W` `E` flags)
 
 ```python
 ```
+
+(There's a bug with this which we're just fixing)
 
 With the `W` and `E` flags, the whole input is taken as the original string and implicitly output.
 
@@ -18,6 +22,8 @@ With the `W` and `E` flags, the whole input is taken as the original string and 
 ```python
 R{xyAx+Y
 ```
+
+[Attempt This Online!](https://ato.pxeger.com/run?1=m72sJKM0Ly9_wYKlpSVpuhYrgqorKh0rtCMhXKjo0milSKXYRYYGEC4A)
 
 Explanation:
 
@@ -39,6 +45,8 @@ Note that `x` defaults to 0 and `y` defaults to 1.
 zC16Ap
 ```
 
+[Attempt This Online!](https://ato.pxeger.com/run?1=m72sJKM0Ly9_wYKlpSVpuhbLqpwNzRwLIByo2NJoJT-lWCgHAA)
+
 Explanation:
 
 ```python
@@ -54,6 +62,8 @@ zC       # Push the ASCII codepage as a string
 ```python
 R{1+'**ZK
 ```
+
+[Attempt This Online!](https://ato.pxeger.com/run?1=m72sJKM0Ly9_wYKlpSVpuhYrg6oNtdW1tKK8IXyo8NJopRSl2EWGBhAuAA)
 
 Explanation:
 
