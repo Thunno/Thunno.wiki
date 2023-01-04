@@ -26,7 +26,8 @@
 |`s`|`a`, `b`|Swap. `b` will now be on top|
 |`t`|`a`|Square root. Push `sqrt(a)`|
 |`u`|`a`|Uppercase. Push `a.upper()`|
-|`v`|`a`|Filter out falsy elements from `a`|
+|`v`|`a`|Filter out None from `a`|
+|`w`|`a`|Filter out falsy elements from `a`|
 |`x`||Push the variable `x`. Defaults to 0|
 |`y`||Push the variable `y`. Defaults to 1|
 |`B`|`a`|Convert `a` from binary to integer|
