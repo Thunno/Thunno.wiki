@@ -11,11 +11,11 @@
 |`d`|`a`|Digits/characters of `a`|
 |`e`|`a`|Map. Usage `e CODE E`|
 |`f`|`a`|Factors of `a`, including 1 and `a`|
-|`g`|`a`, `b`|Regex. Push `findall(a, b)`|
+|`g`|`a`|Filter `a` for the elements where the result of the code is truthy. Usage `g CODE k`|
 |`h`|`a`|Hexadecimal. Push `hex(a)`|
 |`i`|`a`|Convert `a` to integer|
 |`j`|`a`, `b`|Join. Push `b.join(a)`|
-|`k`|`a`, `b`|Index of `b` in `a`|
+|`k`||(End of filter: `g`)|
 |`l`||Empty list. Push `[]`|
 |`m`|`a`|Minimum. Push `min(a)`|
 |`n`|`a`|Negate. Push `-a`|
@@ -26,7 +26,7 @@
 |`s`|`a`, `b`|Swap. `b` will now be on top|
 |`t`|`a`|Square root. Push `sqrt(a)`|
 |`u`|`a`|Uppercase. Push `a.upper()`|
-|`v`|`a`|Filter out None from `a`|
+|`v`|`a`|Filter out falsy elements from `a`|
 |`x`||Push the variable `x`. Defaults to 0|
 |`y`||Push the variable `y`. Defaults to 1|
 |`B`|`a`|Convert `a` from binary to integer|
@@ -113,9 +113,9 @@
 |`Ac`|`a`|Inverse cosine (degrees). Push `arccos(a)`|
 |`Ad`|`a`, `b`|Get `b` as an integer from `a` list of digits in base `a`|
 |`Ae`||Euler's Number. Push `2.718281828459045`|
-|`Af`|`a`|Filter from `a` where result is truthy. Usage `Af CODE Ah`|
+|`Af`|`a`, `b`|Regex. Push `findall(a, b)`|
 |`Ag`|`a`|GCD from a list. Push `gcd(*a)`|
-|`Ah`||(End of filter: `Af`)|
+|`Ah`|`a`, `b`|Index of `b` in `a`|
 |`Ai`|`a`|First `a` integers where result is truthy. Usage `Ai CODE Aj`|
 |`Aj`||(End of first n integers: Ai)|
 |`Ak`|`a`|`a`th integer where result is truthy. Usage `Ak CODE Am`|
@@ -395,7 +395,7 @@
 |`zc`|`a`|Is `a` a strictly decreasing sequence?|
 |`zd`||Push the source code (doexn't work in loops)|
 |`ze`|`a`|Are all the elements of `a` equal?|
-|`zf`||Push `False`|
+|`zf`|`a`|Rotate the stack `a` places|
 |`zg`|`a`, `b`|String index of right-most `a` in `b`|
 |`zh`|`a`, `b`|List index of right-most `a` in `b`|
 |`zi`|`a`|Integer square root of `a`|
