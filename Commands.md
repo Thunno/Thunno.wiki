@@ -377,7 +377,7 @@
 |`zI`|`a`, `b`|Push every index in `b` where the element equals `a`|
 |`zJ`|`a`|Push `'\n'.join(a)`|
 |`zK`|`a`, `b`|Push `b.zfill(a)`|
-|`zL`|`a`, `b`|Push `b.ljust(a)`|
+|`zL`|`a`, `b`, `c`|Push `c.ljust(-a, b)` if `a < 0` else `c.rjust(a, b)`|
 |`zM`||Maximum of the stack|
 |`zN`|`a`|Push `a.isnumeric()`|
 |`zO`|`a`|Push `a.isalpha`|
