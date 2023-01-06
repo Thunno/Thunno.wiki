@@ -394,7 +394,7 @@
 |`za`|`a`|Sign. Push: `1` if `a > 0`; `-1` if `a < 0`; `0` if `a == 0`|
 |`zb`|`a`|Is `a` a strictly increasing sequence?|
 |`zc`|`a`|Is `a` a strictly decreasing sequence?|
-|`zd`||Push the source code (doexn't work in loops)|
+|`zd`||Push the source code (doesn't work in loops)|
 |`ze`|`a`|Are all the elements of `a` equal?|
 |`zf`|`a`|Rotate the stack `a` places|
 |`zg`|`a`, `b`|String index of right-most `a` in `b`|
