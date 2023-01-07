@@ -417,8 +417,8 @@
 |`zy`|`a`|Group `a` by consecutive items|
 |`zz`|`a`|Zip `a` with itself|
 |`z!`||Push `1` and then the first input|
-|`z"`||Push the next four characters as a string|
-|`z'`||Push the next five characters as a string|
+|`z"`||List of strings. Usage `z"String A'String B'String C"`|
+|`z'`||Halve the string between `z'` and `'`|
 |`z#`||Ignore the next two characters|
 |`z$`|`a`, `b`|Zipped swapped modulus. Push `[a[0] % b[0], a[1] % b[1], ...]`|
 |`z%`|`a`, `b`|Zipped modulus. Push `[b[0] % a[0], b[1] % a[1], ...]`|
