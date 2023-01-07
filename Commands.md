@@ -79,7 +79,7 @@
 |`}`||(End of for loop: `{`)|
 |`[`||Infinite loop. Usage `[ CODE ]`|
 |`]`||(End of infinite loop: `[`)|
-|`)`||Break from a loop|
+|`)`|`a`|Break if `a` is truthy|
 |`?`|`a`|If. If `a` is truthy, run the following code|
 |`(`||Else/Endif. Usage `? IF_TRUTHY ( IF_FALSY (`|
 |`#`||(Start of a comment. Everything up to the next newline is ignored.)|
